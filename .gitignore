@@ -1,0 +1,15 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Data files
+data/
+
+# Secrets
+.env
+
+# Logs
+*.log
+
+# venv
+.venv/
